@@ -1,5 +1,5 @@
 
-<img width="1743" height="768" alt="bbox3" src="https://github.com/user-attachments/assets/3d6be47b-6c7b-49e0-bb13-8789838a6d84" />
+<img width="500" alt="bbox3" src="https://github.com/user-attachments/assets/4d95624a-d225-4cb9-b7c7-b89c066c41aa" />
 
 It’s 1989. Andreas Rieke is flipping through an issue of the electronics magazine elrad when one headline stops him cold: “Digital Drum Kit.” The article describes a circuit made up of a mainboard and several so-called “voice cards,” letting you build your own electronic drums. The idea: instead of smashing a real hi-hat, you whack a rubber pad. The signal gets digitized, and—bam—a matching sample plays.
 
@@ -15,6 +15,6 @@ This repository is here to keep the BronxBox alive. Over time, you’ll find sto
 
 One heads-up, though: it’s hard to get around the C64. Luckily, there are still plenty of those beauties out in the wild.
 
-<img height="800" alt="bbox1" src="https://github.com/user-attachments/assets/07cfd240-0f81-4fe1-bc52-8f425fe211aa" />
+<img height="300" alt="bbox1" src="https://github.com/user-attachments/assets/07cfd240-0f81-4fe1-bc52-8f425fe211aa" />
 
-<img height="800" alt="bbox2" src="https://github.com/user-attachments/assets/f448853e-6abe-4204-98d2-a181f2e844b8" />
+<img height="300" alt="bbox2" src="https://github.com/user-attachments/assets/f448853e-6abe-4204-98d2-a181f2e844b8" />
